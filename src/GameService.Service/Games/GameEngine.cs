@@ -11,7 +11,7 @@ public class GameEngine(IMusicServiceClient musicClient, IGameCoordinator coordi
     public const int MaxPlayers = 8;
 
     // The same choices LobbyService offers (LobbyManager.AllowedRounds / AllowedAnswerTimes).
-    public static readonly IReadOnlySet<int> AllowedRounds = new HashSet<int> { 5, 10, 15, 20 };
+    public static readonly IReadOnlySet<int> AllowedRounds = new HashSet<int> { 1, 5, 10, 15, 20 };
     public static readonly IReadOnlySet<int> AllowedAnswerTimes = new HashSet<int> { 15, 30, 45, 60 };
 
     public async Task<CreateGameResponse> CreateGameAsync(CreateGameRequest request, string? bearerToken, CancellationToken cancellationToken = default)
